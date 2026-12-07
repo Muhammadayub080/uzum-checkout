@@ -1,0 +1,15 @@
+{
+  "name": "uzum-checkout",
+  "version": "1.0.0",
+  "description": "Uzum Market uslubidagi checkout API (Swagger UI bilan) va 10 daqiqalik to'lov taymeri",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
